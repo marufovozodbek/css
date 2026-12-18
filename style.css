@@ -1,0 +1,54 @@
+
+body {
+    background: radial-gradient(circle, #30203e, #090711);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    color: pink;
+    letter-spacing: 8px;
+}
+
+.envelope {
+    font-size: 100px;
+    cursor: pointer;
+    margin: 40px;
+    transition: 0.5s;
+}
+
+.envelope:hover {
+    transform: scale(1.2);
+}
+
+#message {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s;
+}
+
+#message.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.rose {
+    font-size: 80px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { filter: drop-shadow(0 0 5px pink); }
+    to { filter: drop-shadow(0 0 25px hotpink); }
+}
+.sabina-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 400;
+    font-style: italic;
+    color: #ffb4d2;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px #ff69a6;
+}
